@@ -1,0 +1,13 @@
+{
+  "meta_data": {
+    "page_size": 20
+  },
+  "api_response": {
+    "users": [
+      {
+        "first_name": "Beth",
+        "last_name": "Bradshaw"
+      }
+    ]
+  }
+}

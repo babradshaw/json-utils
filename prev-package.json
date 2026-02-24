@@ -1,0 +1,15 @@
+{
+  "name": "json-normalizer",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "bin": {
+    "fix-json": "./fix-json.js"
+  },
+  "dependencies": {
+    "json5": "^2.2.3"
+  }
+}
